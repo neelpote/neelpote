@@ -1,55 +1,52 @@
-# ⚡️ Hi, I'm Neel Pote 
+# ⚡ NEEL POTE
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=250&section=header&text=Building%20the%20Decentralized%20Future&fontSize=40&fontAlignY=38&animation=twinkling&desc=BSc%20Blockchain%20Technology%20Student%20|%20Pune,%20India&descAlignY=55&descAlign=50" />
-</div>
-
-### 🚀 About Me
-
-I am a passionate **Blockchain Technology student** currently diving deep into the world of Web3, smart contracts, and decentralized protocol architecture. I'm at the beginning of my developer journey, driven by an immense curiosity and a desire to learn as much as possible about how decentralized networks can reshape the internet. 
-
-*   🔭 **Currently building:** Decentralized applications across **Stellar**, **Ethereum**, and **Midnight** networks. 
-*   🌱 **Currently learning:** Advanced smart contract development and zero-knowledge architectures.
-*   🛠️ **Recent explorations:** 
-    *   **Aegis:** Conceptualizing a shielded OTC dark pool.
-    *   **AlphaVault:** Exploring architecture for decentralized hedge funds.
-    *   **DeCo:** Building user-centric apps on the Stellar testnet.
-    *   Architecting administrative dashboards for college tech festivals (Tantra 2026).
-*   🤝 **Looking to collaborate on:** Open-source Web3 projects, dApps, and anything that pushes the boundaries of blockchain utility.
-*   📫 **How to reach me:** [Insert your email or LinkedIn link here]
+> **Student. Builder. Web3 Explorer.**
+> I am a BSc Blockchain Technology student at the beginning of my developer journey. I have a massive drive to learn, experiment, and build decentralized solutions. My core focus lies in blockchain architecture, smart contracts, and distributed systems.
 
 ---
 
-### 💻 Tech Stack & Tools
+## 🧰 TECH ARSENAL
 
-**Blockchain & Web3:**
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=Ethereum&logoColor=white)
-![Stellar](https://img.shields.io/badge/Stellar-000000?style=for-the-badge&logo=Stellar&logoColor=white)
-![Smart Contracts](https://img.shields.io/badge/Smart_Contracts-20232A?style=for-the-badge&logo=solidity&logoColor=white)
-
-**Languages & Web Dev:**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+| Domain | Technologies |
+| :--- | :--- |
+| **Languages** | JavaScript, TypeScript, Solidity, HTML/CSS |
+| **Blockchain & Web3** | Ethereum, Stellar, Smart Contract Design, dApp Development, Web3.js, Ethers.js |
+| **Frameworks & UI** | React.js, Next.js, Node.js, Express, Tailwind CSS |
+| **Tools & Infrastructure**| Git, GitHub, Vercel, Supabase, Sanity.io, Privy Auth, MongoDB |
 
 ---
 
-### 📈 GitHub Stats
+## 🚀 CORE PROJECTS
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Neel's GitHub Stats" />
-</div>
+### 🛡️ Web3 Tickets | NFT Ticketing Platform
+*A decentralized ticketing ecosystem built to eliminate scalping and fraud.*
+* Engineered smart contracts to issue fraud-proof **ERC-721 NFT tickets**.
+* Implemented strict anti-scalping architecture (max 5 tickets per wallet) and a secure secondary resale marketplace with enforced price limits.
+* Programmed smart contract logic for automatic refunds on cancelled events.
+* **Stack:** React, Ethereum, Supabase, Privy Auth
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117" alt="Neel's GitHub Streak" />
-</div>
+### 🧠 AI-Powered Wallet Manager
+*A comprehensive asset management application deployed on the Stellar network.*
+* Integrated dedicated AI functionalities to assist users with smart wallet management, tracking, and analytics.
+* Built highly responsive and interactive user interfaces for a frictionless Web3 experience.
+* **Stack:** Stellar, React, Next.js, AI Integrations
+
+### 🎓 Learners Academy Platform
+*A high-performance educational platform built for seamless content delivery.*
+* Constructed dynamic, cross-device compatible UI components.
+* Integrated a Headless CMS to enable efficient content management and seamless site updates.
+* Implemented secure contact and inquiry handling pipelines.
+* **Stack:** Next.js, React, TypeScript, Tailwind CSS, Sanity.io, Web3Forms
+
+### 📊 Tantra 2026 Event Management Dashboard
+*A full-stack administrative dashboard to manage large-scale college festival operations.*
+* Engineered real-time tracking systems to monitor the progress and tasks of event coordinators.
+* Developed customized tournament bracket modules to automatically manage eliminations for multiple sporting events.
+* **Stack:** Full-Stack Web Development, Real-time tracking
 
 ---
 
-### ⚡️ Let's Connect!
+## 📫 INITIATE CONTACT
 
-<div align="left">
-  <a href="https://x.com/neel_pote" target="_blank">
-    <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
-  </a>
-</div>
+* **Email:** neelpote96@gmail.com
+* **X:** [https://x.com/neel_pote](https://x.com/neel_pote)
